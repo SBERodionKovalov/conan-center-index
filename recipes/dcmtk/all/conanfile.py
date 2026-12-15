@@ -11,7 +11,6 @@ from conan.tools.scm import Version
 
 required_conan_version = ">=2.0"
 
-
 class DCMTKConan(ConanFile):
     name = "dcmtk"
     description = "DCMTK is a collection of libraries and applications implementing large parts the DICOM standard"

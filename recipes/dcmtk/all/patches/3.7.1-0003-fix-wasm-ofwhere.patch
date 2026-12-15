@@ -1,0 +1,22 @@
+--- a/ofstd/libsrc/ofwhere.c
++++ b/ofstd/libsrc/ofwhere.c
+@@ -550,6 +550,19 @@ int OFgetExecutablePath(char* out, int capacity, int* dirname_length)
+
+ #endif
+
++#elif defined(__EMSCRIPTEN__)
++
++int OFgetExecutablePath(char* out, int capacity, int* dirname_length)
++{
++    // Executable path is not available in the traditional
++    // sense in WebAssembly.
++    (void)out;
++    (void)capacity;
++    (void)dirname_length;
++
++    return -1;
++}
++
+ #else
+
+ #error unsupported platform

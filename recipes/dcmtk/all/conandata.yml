@@ -13,6 +13,10 @@ patches:
     - patch_file: "patches/3.7.1-0002-cmake-check-openssl-symbol.patch"
       patch_description: "CMake: fix OpenSSL compatibility checks"
       patch_type: conan
+  "3.7.1":
+    - patch_file: "patches/3.7.1-0003-fix-wasm-ofwhere.patch"
+      patch_description: "Add Emscripten support in OFgetExecutablePath"
+      patch_type: conan
   "3.6.7":
     - patch_file: "patches/3.6.7-0001-cmake-robust-deps-handling.patch"
       patch_description: "CMake: robust discovery with find_package() and use imported targets"
